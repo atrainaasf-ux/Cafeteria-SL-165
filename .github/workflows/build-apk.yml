@@ -12,7 +12,7 @@ on:
       - '.github/workflows/build-apk.yml'
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -55,3 +55,13 @@ jobs:
           path: android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 30
+
+      - name: Publish APK download for website
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android-latest
+          name: Android app — latest
+          body: Latest Android APK build for Cafeteria SL165.
+          files: android/app/build/outputs/apk/debug/app-debug.apk
+          overwrite_files: true
+          make_latest: false
