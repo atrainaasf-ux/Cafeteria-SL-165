@@ -1,0 +1,16 @@
+{
+  "name": "gocafeteria-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android app wrapper for Cafeteria SL165",
+  "scripts": {
+    "build:android": "mkdir -p www && cp index.html www/index.html && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/core": "^6.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.1"
+  }
+}
