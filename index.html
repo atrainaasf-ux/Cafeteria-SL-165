@@ -372,6 +372,46 @@
       white-space: nowrap;
     }
 
+    .app-download-card {
+      margin: 10px 16px 0;
+      padding: 12px;
+      border: 1px solid #fed7aa;
+      border-radius: 12px;
+      background: #fff7ed;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .app-download-copy { min-width: 0; }
+    .app-download-title {
+      margin: 0;
+      color: #7c2d12;
+      font-size: 13px;
+      font-weight: 800;
+    }
+    .app-download-sub {
+      margin-top: 2px;
+      color: #9a3412;
+      font-size: 11px;
+    }
+    .app-download-btn {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 12px;
+      border-radius: 9px;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .app-download-btn:active { background: var(--primary-dark); }
+
     /* Search & Categories */
     .controls {
       padding: 12px 16px 4px;
@@ -918,6 +958,16 @@
       <span><strong>Комплекс дня: 1700 ₸</strong> • Цикличное меню SL165 (4 недели, Пн–Пт).</span>
       <button type="button" id="bannerEditBtn">JSON</button>
     </div>
+
+    <section class="app-download-card" aria-label="Android приложение">
+      <div class="app-download-copy">
+        <p class="app-download-title">Приложение «Столовая SL165»</p>
+        <div class="app-download-sub">Установите на Android — меню всегда под рукой</div>
+      </div>
+      <a class="app-download-btn" href="https://github.com/atrainaasf-ux/Cafeteria-SL-165/releases/download/android-latest/app-debug.apk" download>
+        ↓ Скачать APK
+      </a>
+    </section>
 
     <div class="photo-disclaimer">
       ℹ️ Картинки с едой не являются действительными — они носят ознакомительный характер и могут не совпадать с реальным видом блюд.
